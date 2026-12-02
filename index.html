@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14111c">
+<title>The Mad Titan — A Hero in His Own Eyes</title>
+<meta name="description" content="Follow Thanos through the fall of Titan, the pursuit of balance, and the silence that follows victory. An interactive adaptation of Tanmay Rawat’s book.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script defer src="story.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the story</a>
+<header class="top"><div class="wrap bar"><a class="brand" href="#top"><span aria-hidden="true" class="sigil"></span>The Mad Titan</a><nav aria-label="Main navigation"><a href="#story">The story</a><a href="#verdict">The verdict</a><a href="#book">The book</a></nav></div></header>
+<main id="main">
+<section id="top" class="hero"><div class="wrap hero-grid">
+<div class="hero-copy"><p class="eyebrow"><span></span>A hero in his own eyes</p><h1>The Mad<br><em>Titan</em></h1><p class="intro">Titan fell. Thanos believes he knows how to keep the rest of the universe from following it.</p><a class="button gold" href="#story">Enter the story</a></div>
+<div class="hero-art"><div class="orbit" aria-hidden="true"></div><img src="assets/cover.webp" width="640" height="908" alt="The Mad Titan book cover, showing Thanos wearing the Infinity Gauntlet."></div>
+</div></section>
+<section id="story" class="story"><div class="wrap">
+<p class="eyebrow"><span></span>Thanos’s account</p><h2>How he got there</h2>
+<p class="section-intro">Follow the choices that turn a warning into a conviction.</p>
+<div class="steps" role="group" aria-label="Story chapters">
+<button type="button" data-chapter="0" aria-pressed="true" aria-controls="chapter">The fall</button><button type="button" data-chapter="1" aria-pressed="false" aria-controls="chapter">The balance</button><button type="button" data-chapter="2" aria-pressed="false" aria-controls="chapter">The cost</button></div>
+<div id="chapter" class="chapter"><div class="chapter-art"><img id="chapter-image" src="assets/titan.webp" alt="An illustration from the book of Titan breaking apart." width="545" height="410"></div><div class="chapter-copy" aria-live="polite"><p class="eyebrow" id="chapter-kicker">Before the madness</p><h3 id="chapter-title">“I saw it coming.”</h3><p id="chapter-text">Thanos watched Titan collapse after his people rejected his plan. In his telling, they mistook hope for a way out. He carries that lesson into every choice that follows.</p><button class="text-button" type="button" id="next">Next chapter <span aria-hidden="true">+</span></button></div></div>
+</div></section>
+<section id="verdict" class="verdict"><div class="wrap verdict-grid">
+<div><p class="eyebrow"><span></span>After the victory</p><h2>Who saves<br>the <em>saviour?</em></h2></div>
+<div><p class="verdict-lead">Thanos has done what he set out to do. In the silence that follows, he still has to decide what salvation means.</p><fieldset><legend>How do you read his victory?</legend><div class="choices"><button type="button" aria-pressed="false" data-verdict="saved">He saved them</button><button type="button" aria-pressed="false" data-verdict="chose">He chose for them</button></div></fieldset><p class="reflection" id="reflection" aria-live="polite"></p></div>
+</div></section>
+<section id="book" class="book"><div class="wrap book-grid">
+<img src="assets/watch.webp" alt="Illustration from the book showing a lone figure on a rocky ledge beneath a circular celestial motif." width="370" height="1490" loading="lazy">
+<div><p class="eyebrow"><span></span>The original publication</p><h2>About the book</h2><p>A story of balance, sacrifice, and conviction, following a hero whose choices reshape the fate of the universe and leave him questioning what salvation truly means.</p><p class="credit">Publication design by Tanmay Rawat</p><a class="button ink" href="assets/the-mad-titan.pdf">Read the book <span>(PDF)</span></a></div></div></section>
+</main><footer><div class="wrap foot"><span>The Mad Titan</span><a href="#top">Back to top</a></div></footer>
+</body></html>
